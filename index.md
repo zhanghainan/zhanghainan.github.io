@@ -31,14 +31,6 @@ Hainan Zhang, received her Ph.D. from the Institute of Computing Technology, Chi
 
 （1）Learning to Erase Private Knowledge from Multi-Documents for Retrieval-Augmented Large Language Models
 
-**MM2026 收录1篇**
-
-（1）Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach
-
-**COLM2026 收录1篇**
-
-（1）GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics
-
 **ACL2026 收录3篇**：
 
 (1) Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation
@@ -47,21 +39,13 @@ Hainan Zhang, received her Ph.D. from the Institute of Computing Technology, Chi
 
 (3) An Efficient Framework for Whole-Page Reranking via Single-Modal Supervision
 
-**SIGIR2026 收录1篇**：
-
-(1) FedMosaic: Federated Retrieval-Augmented Generation via Parametric Adapters
-
-**CVPR2026 收录1篇**：
-
-(1) Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning
-
 **WWW2026 收录1篇**：
 
 (1) Less is More: Compact Clue Selection for Efficient Retrieval-Augmented Generation Reasoning
 
 
 ## 发表论文 Publications
-1.**(CCF B)** Zishuai Zhang, **Hainan Zhang#**, Liang Pang, Weihua Li, Zhiming Zheng. GRASS: Gradient-Shift Signals for Generalizable Hallucination Detection in Large Language Models[J]//TACL.
+1. **(CCF B)** Zishuai Zhang, **Hainan Zhang#**, Liang Pang, Weihua Li, Zhiming Zheng. GRASS: Gradient-Shift Signals for Generalizable Hallucination Detection in Large Language Models[J]//TACL.
 2. **(CCF A)** Shule Lu, **Hainan Zhang#**, Yujing Wang, Qianchi Zhang, Xiaoshan Yang, Hongwei Zheng, Yongxin Tong, Zhiming Zheng. Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models[C].//AAAI 2027.
 3. **(CCF A)** Heliang Mao, Yu Qiu, Qianchi Zhang, **Hainan Zhang**, Sijia Wen, Zhiming Zheng. Exact Structural Control in 3D Asset Generation via Multi-Modal Conditioning and Edge-Enhanced Optimization[C].//AAAI 2027.
 4. **(CCF B)** Jinwen Chen, Shuai Gong, Shiwen Zhang, Zheng Zhang, Yachao Zhao, Lingxiang Wang, Haibo Zhou, Yuan Zhan, Wei Lin, **Hainan Zhang#**. LocalSUG: Geography-Aware LLM for Query Suggestion in Local-Life Services[C].//EMNLP 2026.
